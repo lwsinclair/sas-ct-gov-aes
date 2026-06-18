@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_ct_upload_aefreq",
+  "source_file": "CT_Upload.sas",
+  "source_blob_sha": "527b854f084cd617494ddbf8e357cec37c98a494",
+  "source_commit": "560ecd3646f71eeeb288d7bce0f8b9c07b46c73c",
+  "tier": "real_data",
+  "notes": "Caller for the CT_Upload macro: generates the ClinicalTrials.gov AE summary deliverable (aefreq) from mock subject-level (subj, 8 randomized subjects / 2 arms) and coded-AE (adae, 11 events carrying trt) datasets in WORK, OUTPATH=./out. Two terminator/expression forms adjusted inline (marked [bundle]) so the macro runs in this runner: %eval(&DUPCOUNT>0) -> %sysevalf(&DUPCOUNT>0,boolean), and a PROC SQL run; -> quit;. All AE-counting logic (proc sort/sql/transpose, FREQTHRESH filter, total-AE and All-Cause-Mortality rows) is the author's, unchanged. Output deterministic across repeated POSTs."
+}

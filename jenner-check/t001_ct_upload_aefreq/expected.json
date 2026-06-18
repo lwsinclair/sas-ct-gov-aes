@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T19:01:51Z",
+  "_captured_run_id": "r_019edc1c14327b01a52f4208144b63fa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote subj (8 rows, 3 columns).",
+    "NOTE: Wrote adae (11 rows, 6 columns).",
+    "NOTE: Library OUT assigned path=./out.",
+    "NOTE: Wrote _adae1 (11 rows, 6 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "OrganSystemName",
+    "All-Cause Mortality",
+    "ReportedEvents-InterventionGroup.1"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

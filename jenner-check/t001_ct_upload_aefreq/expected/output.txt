@@ -1,0 +1,12 @@
+
+  Obs   SAE         AssessmentType  SourceVocabulary          OrganSystemName                 Term                    ReportingGroupID              cat_var  Counts
+-----  ----  ---------------------  ----------------  -----------------------  -------------------  ----------------------------------  -------------------  ------
+    1  True  Systematic Assessment  MedDRA 13.1       Cardiac_disorders        Cardiac_arrest       ReportedEvents-InterventionGroup.1  numEvents            0
+    2  True  Systematic Assessment  MedDRA 13.1       Cardiac_disorders        Cardiac_arrest       ReportedEvents-InterventionGroup.1  numSubjectsAffected  0
+    3  True  Systematic Assessment  MedDRA 13.1       Cardiac_disorders        Cardiac_arrest       ReportedEvents-InterventionGroup.1  numSubjects          0
+    4  True  Systematic Assessment  MedDRA 13.1       Immune_system_disorders  Anaphylaxis          ReportedEvents-InterventionGroup.1  numEvents            0
+    5  True  Systematic Assessment  MedDRA 13.1       Immune_system_disorders  Anaphylaxis          ReportedEvents-InterventionGroup.1  numSubjectsAffected  0
+    6  True  Systematic Assessment  MedDRA 13.1       Immune_system_disorders  Anaphylaxis          ReportedEvents-InterventionGroup.1  numSubjects          0
+    7  True  Systematic Assessment  MedDRA 13.1       All-Cause Mortality      All-Cause Mortality  ReportedEvents-InterventionGroup.1  numSubjectsEvents    0
+    8  True  Systematic Assessment  MedDRA 13.1       All-Cause Mortality      All-Cause Mortality  ReportedEvents-InterventionGroup.1  partAtRiskEvents     0
+
